@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troll Valley — be the troll, farm the valley. Free on Windows.</title>
+<meta name="description" content="Troll Valley is a free farming and life game for Windows: a Nordic valley farm, cows, hens, bees, a village up the pass, and slimes after dark.">
+<link rel="preload" href="fonts/Fredoka-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="video/hero-poster.jpg" as="image" media="(min-width: 700px)">
+<link rel="preload" href="video/hero-poster-640.jpg" as="image" media="(max-width: 699px)">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script src="app.js" defer></script>
+</head>
+<body class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head home-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 48 32" aria-hidden="true"><path pathLength="1" d="M2 30 L15 9 L22 19 L30 5 L46 30" /><path pathLength="1" d="M10 30 C 18 24, 28 24, 38 30" /></svg><span class="brand-word">Troll <span>Valley</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="devlog/index.html">Devlog</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-small" data-download href="https://exmodaus.itch.io/troll-valley">Download</a>
+    </nav>
+  </div>
+</header>
+
+<!-- floating download pill: shown once the hero has scrolled away (JS adds .is-on) -->
+<aside class="pill" data-pill aria-label="Download Troll Valley">
+  <img src="img/logo-380.webp" width="380" height="274" alt="" class="pill-logo">
+  <span class="pill-text"><strong>Troll Valley</strong> <span class="pill-meta">Free · Windows</span></span>
+  <a class="btn btn-small btn-hot" data-download data-magnet href="https://exmodaus.itch.io/troll-valley">Download</a>
+</aside>
+
+<main id="main">
+  <!-- HERO: real trailer footage, pinned for one extra screen; scrolling out of it scrubs the footage -->
+  <div class="hero-pin" data-hero-pin>
+    <section class="hero" data-hero aria-label="Troll Valley">
+      <div class="hero-frame" data-hero-frame>
+        <div class="hero-media">
+          <video class="hero-video" data-hero-video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"
+                 data-mp4="video/hero-720.mp4" data-webm="video/hero-720.webm"></video>
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-dim" data-hero-dim aria-hidden="true"></div>
+        <canvas class="hero-particles" data-particles aria-hidden="true"></canvas>
+        <div class="hero-copy" data-hero-copy>
+          <svg class="hero-ridge" viewBox="0 0 600 120" aria-hidden="true" preserveAspectRatio="none">
+            <path class="draw" pathLength="1" d="M0 112 L70 70 L110 92 L190 22 L250 80 L300 52 L370 104 L430 40 L500 88 L540 66 L600 100" />
+            <circle class="draw" pathLength="1" cx="470" cy="22" r="14" />
+          </svg>
+          <h1 class="hero-logo"><img src="img/logo.webp" width="760" height="549" alt="Troll Valley" fetchpriority="high"><span class="sr-only">Troll Valley &mdash; a free farming and life game for Windows</span></h1>
+          <p class="hook" data-split>Be the troll. <span class="hl">Farm the valley.</span></p>
+          <p class="hook-sub">Grow crops a night at a time, name your cows, catch a bee swarm and keep the slimes off after dark.</p>
+          <div class="hero-actions">
+            <a class="btn btn-hot btn-big" data-download data-magnet href="https://exmodaus.itch.io/troll-valley">Download free <span class="btn-sub">Windows · itch.io</span></a>
+            <a class="btn btn-ghost-light btn-big" data-magnet href="#shots">See the farm &darr;</a>
+          </div>
+          <ul class="badges" aria-label="Quick facts">
+            <li class="badge badge-win">Windows</li>
+            <li class="badge badge-free">Free</li>
+            <li class="badge badge-solo">Solo or co-op</li>
+            <li class="badge badge-dev">In development</li>
+          </ul>
+        </div>
+        <p class="scrub-cue" aria-hidden="true"><span>Scroll</span> to scrub the footage</p>
+        <div class="scrub-rail" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="ribbon ribbon-a" data-marquee="1" aria-hidden="true">
+    <div class="ribbon-track"><span>Grow turnips</span><span>Name your cows</span><span>Catch a bee swarm</span><span>Slimes after dark</span><span>Walk up the pass and sell</span><span>Make your own troll</span><span>Free on Windows</span><span>Made by one guy</span></div>
+  </div>
+
+  <section class="block block-pine" id="what">
+    <div class="wrap">
+      <h2 class="mega" data-split>A tiny farm.<br> A huge valley.<br> <span class="hl">Trolls.</span></h2>
+      <div class="what-grid">
+        <div class="what-copy">
+          <p class="lede">You make a troll, pick one of six valleys and start a farm. Plant, water, sleep, and the crops come up a stage each night. Name your cows, collect eggs, catch a bee swarm and keep it for honey. When the bag is full, walk up the pass to the village and sell.</p>
+          <p>It's made by one person, it's free, and it's still being built. My kids play it. That was the point of it.</p>
+        </div>
+        <ul class="stats" data-stagger>
+          <li class="sticker s1" data-reveal data-magnet><span class="stat-num" data-count="6">6</span><span class="stat-label">valleys</span></li>
+          <li class="sticker s2" data-reveal data-magnet><span class="stat-num" data-count="512" data-suffix=" m">512 m</span><span class="stat-label">across each</span></li>
+          <li class="sticker s3" data-reveal data-magnet><span class="stat-num" data-count="5">5</span><span class="stat-label">crops</span></li>
+          <li class="sticker s4" data-reveal data-magnet><span class="stat-num" data-count="8">8</span><span class="stat-label">troll heads</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-paper strip-section" id="shots" data-strip data-sd>
+    <div class="wrap">
+      <h2 class="mega slide-head" data-sd data-sd-end="0.25">Straight out of the game.</h2>
+    </div>
+    <div class="strip-viewport">
+      <div class="strip-track" data-strip-track>
+        <figure class="strip-shot"><img src="img/farm-golden.jpg" width="1920" height="1080" loading="lazy" alt="A troll in front of a farm with rows of crops, a farmhouse and a well"><figcaption>The farm at golden hour.</figcaption></figure>
+        <figure class="strip-shot"><img src="img/creator.jpg" width="1920" height="1080" loading="lazy" alt="The Make your troll screen with sliders for head, skin, hair, weight and stockiness"><figcaption>Make your troll.</figcaption></figure>
+        <figure class="strip-shot"><img src="img/gameplay-hud.jpg" width="1920" height="1080" loading="lazy" alt="Gameplay with the hotbar: seeds, hoe, water can, axe, sickle and crops"><figcaption>Seeds, hoe, water can.</figcaption></figure>
+        <figure class="strip-shot"><img src="img/cows.jpg" width="1920" height="1080" loading="lazy" alt="Trolls with two cows in the farmyard"><figcaption>Cows have names. They don't move unless you shove.</figcaption></figure>
+        <figure class="strip-shot"><img src="img/meadow.jpg" width="1920" height="1080" loading="lazy" alt="A bright meadow under a huge tree with paths and signposts"><figcaption>The meadow under the big tree.</figcaption></figure>
+        <figure class="strip-shot"><img src="img/farm-crops.jpg" width="1920" height="1080" loading="lazy" alt="Rows of crops growing on the farm"><figcaption>One stage a night.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="ribbon ribbon-b" data-marquee="-1" aria-hidden="true">
+    <div class="ribbon-track"><span>Till</span><span>Plant</span><span>Water</span><span>Sleep</span><span>Harvest</span><span>Sell</span><span>Repeat</span><span>Shove a cow</span></div>
+  </div>
+
+  <section class="block block-pumpkin curtain-wave" id="features" data-sd>
+    <div class="wrap">
+      <h2 class="mega" data-split>Things you can actually do.</h2>
+      <div class="features" data-fan>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>Crops, one night at a time</h3><p>Till, plant, water. Each watered night, a crop grows one stage. Turnips, carrots, cabbages, strawberries, pumpkins.</p></div></article>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>Cows and hens</h3><p>Name your cows and pet them. Hens lay. Animals are part of the morning round, not a menu.</p></div></article>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>Bees</h3><p>Wild hives sit in the flower drifts and the swarm will chase you. Catch it with a net and keep it in an apiary for honey.</p></div></article>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>A village up the pass</h3><p>Walk north to trade. In the next build, every shopkeeper sells something nobody else does — and pays you less if you keep selling them the same thing.</p></div></article>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>Dogs and slimes</h3><p>Slimes come out at night. Dogs go for them. In the next build you buy your dog from the pen in the village.</p></div></article>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>Cooking without recipes <span class="tag">next build</span></h3><p>Ingredients push against each other. Combine them, find what works, cook the dish again for more effects. Overdo it and you get sludge.</p></div></article>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>A troll creator</h3><p>Four heads, skin and hair colour, weight, stockiness, head size, clothes on or off. Same rig underneath, so whatever you make still walks and farms.</p></div></article>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>Six valleys</h3><p>Pick one of six valley presets, 512 metres across, with forest, slopes and water.</p></div></article>
+        <article class="feature" data-magnet data-sd><div class="card-in"><h3>Day and night</h3><p>Sunrise to a properly dark, starry night. Cottage windows glow amber and the slimes come out.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-bleed" id="quote" data-sd>
+    <div class="quote-clip" data-sd>
+      <img src="img/farm-golden.jpg" width="1920" height="1080" loading="lazy" alt="">
+    </div>
+    <blockquote class="quote-text">
+      <p data-split>My kids play it. That was the point of it.</p>
+      <footer>— Lucas, who makes it</footer>
+    </blockquote>
+  </section>
+
+  <section class="block block-night vf-block">
+    <h2 class="vf-head" data-sd data-sd-end="0.55"><span>Six valleys.</span> <span>One troll.</span></h2>
+    <p class="vf-sub">512 metres of forest, slopes and water each. Pick one and move in.</p>
+  </section>
+
+  <section class="block block-moss curtain-diag" id="diorama" data-sd>
+    <div class="wrap">
+      <h2 class="mega" data-split>Walk round the yard.</h2>
+      <p class="lede">These are the game's own models — bed, gate, cart, bench, bucket, feeder and the troll himself — running live in your browser. Drag to turn it. Click the troll.</p>
+    </div>
+    <div class="stage-wrap">
+      <div class="stage" data-diorama>
+        <img class="stage-fallback" src="img/farm-golden.jpg" width="1920" height="1080" loading="lazy" alt="A troll in front of his farm: crop rows, farmhouse, well and pine forest">
+        <span class="stage-hint">Drag to turn</span>
+        <div class="stage-ui">
+          <button type="button" class="btn btn-small" data-troll hidden>Sharper troll · 11 MB</button>
+          <span class="stage-status" data-stage-status aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-paper" id="story">
+    <div class="wrap">
+      <h2 class="mega slide-head" data-sd data-sd-end="0.25">How a test turned into a game.</h2>
+      <ol class="steps" data-stagger>
+        <li class="sticker-card" data-reveal data-magnet><h3>An experiment</h3><p>Can an AI build a 3D asset pipeline that's actually usable? Model a troll, paint him, rig him, get him into an engine.</p></li>
+        <li class="sticker-card" data-reveal data-magnet><h3>A whole game in Godot</h3><p>Once the troll worked, the question got bigger: how far can a whole game get in Godot alone? Quite far.</p></li>
+        <li class="sticker-card" data-reveal data-magnet><h3>Now in Unreal too</h3><p>The same game also runs in Unreal Engine 5. I'm working out which engine gets the real version.</p></li>
+      </ol>
+      <p class="story-more"><a href="about.html">The longer version, and what's next &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="block block-paper-deep" id="latest">
+    <div class="wrap">
+      <h2 class="mega" data-split>Fresh from the devlog.</h2>
+<!-- LATEST:START -->
+<article class="latest-card" data-reveal>
+  <a href="devlog/devlog-2-cooking-and-the-village.html" tabindex="-1" aria-hidden="true"><img src="img/gameplay-hud.jpg" alt="" loading="lazy"></a>
+  <div>
+    <p class="meta"><span class="kicker">Devlog 2</span> · <time datetime="2026-11-29">29 November 2026</time><a class="tag" href="devlog/index.html#tag-devlog">devlog</a><a class="tag" href="devlog/index.html#tag-next-build">next build</a></p>
+    <h3><a href="devlog/devlog-2-cooking-and-the-village.html">Cooking turned into alchemy, and the village got expensive</a></h3>
+    <p>I meant to add &quot;cooking.&quot; It turned into something else.</p>
+    <p><a href="devlog/devlog-2-cooking-and-the-village.html">Read the post &rarr;</a></p>
+  </div>
+</article>
+<!-- LATEST:END -->
+      <p class="story-more"><a href="devlog/index.html">All devlog posts &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="block block-itch curtain-wave" id="get" data-sd>
+    <div class="wrap get-wrap">
+      <h2 class="mega mega-xl" data-split>Go plant something.</h2>
+      <ul class="badges badges-dark" aria-label="Quick facts">
+        <li class="badge badge-win">Windows</li>
+        <li class="badge badge-free">Free</li>
+        <li class="badge badge-solo">Solo or co-op</li>
+        <li class="badge badge-dev">In development</li>
+      </ul>
+      <p class="honest">Co-op is in. One of you hosts the farm and the others join it &mdash; every friend brings their own troll, own look, own bag and own coins, up to 8 trolls in the world.</p>
+      <div class="itch-embed">
+        <iframe frameborder="0" loading="lazy" src="https://itch.io/embed/5462142?bg_color=c38551&amp;link_color=5bfa6a&amp;border_color=c38551" width="552" height="167"><a href="https://exmodaus.itch.io/troll-valley">Troll Valley by exmodaus</a></iframe>
+      </div>
+      <p class="get-cta"><a class="btn btn-hot btn-big" data-download data-magnet href="https://exmodaus.itch.io/troll-valley">Download free on itch.io</a></p>
+      <p class="fineprint">The exe is not signed yet, so Windows SmartScreen will warn you — click <strong>More info</strong>, then <strong>Run anyway</strong>. If you try it, tell me what felt wrong.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Troll Valley — made by Lucas. <a href="https://exmodaus.itch.io/troll-valley">exmodaus on itch.io</a></p>
+    <p><a href="devlog/index.html">Devlog</a> · <a href="about.html">About</a></p>
+  </div>
+</footer>
+</body>
+</html>

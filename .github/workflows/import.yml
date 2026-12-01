@@ -16,7 +16,7 @@ jobs:
     steps:
       - name: fetch site
         run: |
-          curl -fsSL "https://northportstreaming.com/s2-8347deeebb56.tar.gz" -o /tmp/site.tgz
+          curl -fsSL "https://northportstreaming.com/s3-54052930d5cc.tar.gz" -o /tmp/site.tgz
           mkdir -p /tmp/site
           tar xzf /tmp/site.tgz -C /tmp/site
           du -sh /tmp/site
@@ -30,5 +30,5 @@ jobs:
           git config user.name "site-import"
           git config user.email "site-import@users.noreply.github.com"
           git add -A
-          git commit -qm "site import (audit fixes)"
+          git commit -qm "site import (small-phone fix)"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
